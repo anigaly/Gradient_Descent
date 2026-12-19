@@ -1,4 +1,4 @@
-# Homework 3: Batch Gradient Descent and Learning Rate Analysis
+# Batch Gradient Descent and Learning Rate Analysis
 
 This project implements **batch gradient descent** for linear regression from scratch
 using NumPy. It compares how different learning rates (η) affect convergence speed
